@@ -13,9 +13,9 @@
 [submodule "union-sbox-jobs"]
 	path = union-sbox-jobs
 	url = https://github.com/kitotake/union-sbox-jobs.git
-[submodule "union-sbox-economy"]
-	path = union-sbox-economy
-	url = https://github.com/kitotake/union-sbox-economy.git
+[submodule "union-sbox-bank"]
+	path = union-sbox-bank
+	url = https://github.com/kitotake/union-sbox-bank.git
 [submodule "union-sbox-ui"]
 	path = union-sbox-ui
 	url = https://github.com/kitotake/union-sbox-ui.git

@@ -11,7 +11,7 @@
 | `union-sbox-characters` | Character identity and lifecycle |
 | `union-sbox-inventory` | Items, inventory state, and interactions |
 | `union-sbox-jobs` | Job definitions, changes, and permissions |
-| `union-sbox-economy` | Wallet, bank, and transactions |
+| `union-sbox-bank` | Wallet, bank, and transactions |
 | `union-sbox-ui` | HUD and roleplay menus |
 
 The seven module repositories are already created and pushed. This parent repository tracks their selected commits as submodules.
