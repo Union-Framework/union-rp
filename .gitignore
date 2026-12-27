@@ -1,20 +1,24 @@
-archive/initial-scaffold/
+# Fichiers temporaires Windows et éditeurs
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vs/
+.idea/
+*.user
+*.suo
 
-# Keep local s&box installations and server data outside this source repository.
+# Installation locale et données du serveur s&box
 /_CommonRedist/
 /_redist/
 /.source2/
-/addons/
 /appcache/
-/bin/
-/config/
 /core/
 /data/
 /depotcache/
 /download/
 /logs/
 /mounts/
-/resources/
+/config/
 /steamapps/
 /userdata/
 /.version
@@ -23,3 +27,41 @@ archive/initial-scaffold/
 /steamwebrtc*.dll
 /tier0_s*.dll
 /vstdlib_s*.dll
+
+# Addons fournis avec l'installation s&box
+/addons/benchmark/
+/addons/citizen/
+/addons/content/
+/addons/editor/
+/addons/flatgrass/
+/addons/menu/
+/addons/sandbox/
+/addons/tools/
+
+# Caches et sorties de compilation, y compris dans les sous-modules
+**/.bin/
+**/.sbox/
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/coverage/
+**/*.vmat_c
+**/*.vmdl_c
+**/*.vtex_c
+**/*.vpcf_c
+**/*.vsnd_c
+**/*.vmap_c
+**/*.prefab_c
+**/*.scene_c
+**/*.log
+**/*.tmp
+
+# Fichiers locaux pouvant contenir des secrets
+.env
+.env.*
+!.env.example
+/start.bat
+
+# Ancienne base de démarrage conservée localement
+/archive/initial-scaffold/
