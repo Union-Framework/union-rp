@@ -18,7 +18,8 @@ Desktop.ini
 /download/
 /logs/
 /mounts/
-/config/
+/config/*
+!/config/workshop.json
 /steamapps/
 /userdata/
 /.version
