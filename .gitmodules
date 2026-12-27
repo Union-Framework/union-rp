@@ -1,21 +1,21 @@
 [submodule "union-sbox-framework"]
-	path = union-sbox-framework
+	path = resources/union-sbox-framework
 	url = https://github.com/kitotake/union-sbox-framework.git
 [submodule "union-sbox-gamemode"]
-	path = union-sbox-gamemode
+	path = resources/union-sbox-gamemode
 	url = https://github.com/kitotake/union-sbox-gamemode.git
 [submodule "union-sbox-characters"]
-	path = union-sbox-characters
+	path = resources/union-sbox-characters
 	url = https://github.com/kitotake/union-sbox-characters.git
 [submodule "union-sbox-inventory"]
-	path = union-sbox-inventory
+	path = resources/union-sbox-inventory
 	url = https://github.com/kitotake/union-sbox-inventory.git
 [submodule "union-sbox-jobs"]
-	path = union-sbox-jobs
+	path = resources/union-sbox-jobs
 	url = https://github.com/kitotake/union-sbox-jobs.git
 [submodule "union-sbox-bank"]
-	path = union-sbox-bank
+	path = resources/union-sbox-bank
 	url = https://github.com/kitotake/union-sbox-bank.git
 [submodule "union-sbox-ui"]
-	path = union-sbox-ui
+	path = resources/union-sbox-ui
 	url = https://github.com/kitotake/union-sbox-ui.git
