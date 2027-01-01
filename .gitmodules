@@ -19,3 +19,12 @@
 [submodule "union_sbox_status"]
 	path = resources/union_sbox_status
 	url = https://github.com/kitotake/union-sbox-status.git
+[submodule "union-sbox-papiers"]
+	path = resources/union-sbox-papiers
+	url = https://github.com/kitotake/union-sbox-papiers.git
+[submodule "union_sbox_medical"]
+	path = resources/union_sbox_medical
+	url = https://github.com/kitotake/union-sbox-medical.git
+[submodule "union_sbox_job"]
+	path = resources/union_sbox_job
+	url = https://github.com/kitotake/union-sbox-job.git

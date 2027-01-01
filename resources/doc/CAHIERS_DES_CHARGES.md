@@ -1,23 +1,23 @@
 # Cahiers des charges : règles communes et ordre
 
-**Date :** 1er janvier 2027. **État :** proposition, à valider par l'utilisateur.
+**Date :** 1er janvier 2027. **État :** Papiers, Médical et Métiers sont écrits et testés hors du jeu, avec les réponses conseillées. Les autres restent des propositions, à valider par l'utilisateur.
 
-Huit projets n'ont encore aucun code. Chacun a son cahier dans son dossier. Ce document contient ce qui vaut pour tous.
+Huit projets ont chacun leur cahier dans leur dossier. Cinq n'ont encore aucun code. Ce document contient ce qui vaut pour tous.
 
-| Ordre | Projet | En une phrase | Cahier |
-|---|---|---|---|
-| 1 | Papiers | Carte d'identité, permis de conduire, permis d'arme unique | [cahier](../union-sbox-papiers/CAHIER_DES_CHARGES.md) |
-| 2 | Médical | Blessures, soins, appel au 15, fiche patient | [cahier](../union_sbox_medical/CAHIER_DES_CHARGES.md) |
-| 3 | Métiers | Missions, grades et service pour les métiers légaux | [cahier](../union_sbox_job/CAHIER_DES_CHARGES.md) |
-| 4 | Véhicules | Acheter sa voiture, la garer, la retrouver | [cahier](../union-sbox-vehicles/CAHIER_DES_CHARGES.md) |
-| 5 | Logement | Acheter ou louer un logement qui reste à soi | [cahier](../union-sbox-housing/CAHIER_DES_CHARGES.md) |
-| 6 | Téléphone | Le téléphone Union et ses applications | [cahier](../union-sbox-phone/CAHIER_DES_CHARGES.md) |
-| 7 | Fabrication | Établis et recettes avec les objets de l'inventaire | [cahier](../union-sbox-crafting/CAHIER_DES_CHARGES.md) |
-| 8 | Métiers illégaux | Cambriolage, vol de voiture, receleur | [cahier](../union_sbox_job_illegal/CAHIER_DES_CHARGES.md) |
+| Ordre | Projet | En une phrase | Cahier | État |
+|---|---|---|---|---|
+| 1 | Papiers | Carte d'identité, permis de conduire, permis d'arme unique | [cahier](../union-sbox-papiers/CAHIER_DES_CHARGES.md) | Lot 1 écrit |
+| 2 | Médical | Blessures, soins, appel au 15, fiche patient | [cahier](../union_sbox_medical/CAHIER_DES_CHARGES.md) | Lot 1 écrit |
+| 3 | Métiers | Missions, grades et service pour les métiers légaux | [cahier](../union_sbox_job/CAHIER_DES_CHARGES.md) | Lots 1 et 2 écrits |
+| 4 | Véhicules | Acheter sa voiture, la garer, la retrouver | [cahier](../union-sbox-vehicles/CAHIER_DES_CHARGES.md) | À écrire |
+| 5 | Logement | Acheter ou louer un logement qui reste à soi | [cahier](../union-sbox-housing/CAHIER_DES_CHARGES.md) | À écrire |
+| 6 | Téléphone | Le téléphone Union et ses applications | [cahier](../union-sbox-phone/CAHIER_DES_CHARGES.md) | À écrire |
+| 7 | Fabrication | Établis et recettes avec les objets de l'inventaire | [cahier](../union-sbox-crafting/CAHIER_DES_CHARGES.md) | À écrire |
+| 8 | Métiers illégaux | Cambriolage, vol de voiture, receleur | [cahier](../union_sbox_job_illegal/CAHIER_DES_CHARGES.md) | À écrire |
 
 ## Pourquoi cet ordre
 
-- **Papiers** est petit et règle un vrai problème : deux permis d'arme s'ignorent aujourd'hui.
+- **Papiers** est petit et règle un vrai problème : deux permis d'arme s'ignoraient. La police lit maintenant le sien.
 - **Médical** et **Métiers** donnent une raison de jouer aux citoyens qui ne sont ni policiers ni voleurs.
 - **Véhicules** et **Logement** partagent la même idée : un bien acheté qui survit au redémarrage.
 - **Téléphone** vient après, car ses applications affichent ce que les autres modules savent faire.
@@ -52,8 +52,8 @@ Huit projets n'ont encore aucun code. Chacun a son cahier dans son dossier. Ce d
 
 ## Touches et commandes déjà prises
 
-- **Touches :** I, K, 1-9, molette et F7 (inventaire), F8 (police), F6 (s&box).
-- **Commandes :** `/17`, `/police`, `/bankadmin`, `/weapon`, et `/911`, `/112`, `/999` (DXRP).
+- **Touches :** I, K, 1-9, molette et F7 (inventaire), F8 (police), F10 (médical), F11 (papiers), X (roue d'outils), F6 (s&box). F9 est gardée pour le téléphone.
+- **Commandes :** `/17`, `/police`, `/papiers`, `/guichet`, `/soins`, `/hopital`, `/service`, `/mission`, `/taxi`, `/course`, `/metier`, `/bankadmin`, `/weapon`, et `/911`, `/112`, `/999` (DXRP).
 
 ## Un module est terminé quand
 
@@ -67,7 +67,7 @@ Huit projets n'ont encore aucun code. Chacun a son cahier dans son dossier. Ce d
 
 Chaque cahier finit par ses questions. Celles-ci changent le plus de choses :
 
-1. **Papiers :** remplacer l'addon Citizen ID, ou le garder à côté ?
+1. **Papiers :** remplacer l'addon Citizen ID, ou le garder à côté ? Écrit pour le remplacer, à confirmer.
 2. **Téléphone :** ton propre écran, avec les appels de DXRP derrière ?
 3. **Métiers illégaux :** garder Cocaine Factory ?
 4. **Logement :** achat définitif, location, ou les deux ?

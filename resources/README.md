@@ -10,6 +10,9 @@ Serveur roleplay français sur s&box, construit par-dessus DXRP (`dxura.rp`). Ch
 | [`union-sbox-bank`](union-sbox-bank) | Cartes, paiements, blanchiment, braquages | Testé seul en jeu |
 | [`union_sbox_weapons`](union_sbox_weapons) | Armes, numéros de série, accessoires | Testé seul en jeu, en développement |
 | [`union-sbox-police`](union-sbox-police) | Ordinateur, casiers, appels au 17 | Testé hors du jeu |
+| [`union-sbox-papiers`](union-sbox-papiers) | Carte d'identité, permis d'arme unique | Testé hors du jeu |
+| [`union_sbox_medical`](union_sbox_medical) | Blessures et soins | Testé hors du jeu |
+| [`union_sbox_job`](union_sbox_job) | Missions, grades, taxi | Testé hors du jeu |
 | [`union-sbox-RTM`](union-sbox-RTM) | Roue d'outils | Écrit, aucun essai noté |
 | [`union-sbox-ui`](union-sbox-ui) | Notifications, compteur de vitesse | En C#, à réécrire en `.csx` |
 | [`union_sbox_status`](union_sbox_status) | Faim, soif, endurance | En C#, à réécrire en `.csx` |
@@ -18,7 +21,16 @@ Serveur roleplay français sur s&box, construit par-dessus DXRP (`dxura.rp`). Ch
 
 ## Projets à commencer
 
-Papiers, médical, métiers, véhicules, logement, téléphone, fabrication et métiers illégaux : voir les [cahiers des charges](doc/CAHIERS_DES_CHARGES.md).
+Véhicules, logement, téléphone, fabrication et métiers illégaux : voir les [cahiers des charges](doc/CAHIERS_DES_CHARGES.md).
+
+## Mémoire du code
+
+Le coffre Obsidian `D:\down\sbox-addon-union-RP` décrit chaque script et ses liens, dans « 5 - Mémoire ». Après un changement de code, depuis ce dossier :
+
+```sh
+node doc/memoire.mjs          # montre les différences, n'écrit rien
+node doc/memoire.mjs ecrire   # met les notes à jour
+```
 
 ## À savoir avant de coder
 
