@@ -1,6 +1,6 @@
 # Cahiers des charges : règles communes et ordre
 
-**Date :** 1er janvier 2027. **État :** Papiers, Médical et Métiers sont écrits et testés hors du jeu, avec les réponses conseillées. Les autres restent des propositions, à valider par l'utilisateur.
+**Date :** 1er janvier 2027. **État :** Papiers, Médical et Métiers sont écrits, testés hors du jeu et essayés seul dans l'éditeur, avec les réponses conseillées. Les autres restent des propositions, à valider par l'utilisateur.
 
 Huit projets ont chacun leur cahier dans leur dossier. Cinq n'ont encore aucun code. Ce document contient ce qui vaut pour tous.
 

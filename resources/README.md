@@ -9,10 +9,10 @@ Serveur roleplay français sur s&box, construit par-dessus DXRP (`dxura.rp`). Ch
 | [`union-sbox-inventory`](union-sbox-inventory) | Objets, sacs, coffres, vendeurs | Testé seul en jeu. Version `.csx` dans `csx/` |
 | [`union-sbox-bank`](union-sbox-bank) | Cartes, paiements, blanchiment, braquages | Testé seul en jeu |
 | [`union_sbox_weapons`](union_sbox_weapons) | Armes, numéros de série, accessoires | Testé seul en jeu, en développement |
-| [`union-sbox-police`](union-sbox-police) | Ordinateur, casiers, appels au 17 | Testé hors du jeu |
-| [`union-sbox-papiers`](union-sbox-papiers) | Carte d'identité, permis d'arme unique | Testé hors du jeu |
-| [`union_sbox_medical`](union_sbox_medical) | Blessures et soins | Testé hors du jeu |
-| [`union_sbox_job`](union_sbox_job) | Missions, grades, taxi | Testé hors du jeu |
+| [`union-sbox-police`](union-sbox-police) | Ordinateur, casiers, appels au 17 | Testé seul en jeu |
+| [`union-sbox-papiers`](union-sbox-papiers) | Carte d'identité, permis d'arme unique | Testé seul en jeu |
+| [`union_sbox_medical`](union_sbox_medical) | Blessures et soins | Testé seul en jeu |
+| [`union_sbox_job`](union_sbox_job) | Missions, grades, taxi | Testé seul en jeu, sauf le taxi |
 | [`union-sbox-RTM`](union-sbox-RTM) | Roue d'outils | Écrit, aucun essai noté |
 | [`union-sbox-ui`](union-sbox-ui) | Notifications, compteur de vitesse | En C#, à réécrire en `.csx` |
 | [`union_sbox_status`](union_sbox_status) | Faim, soif, endurance | En C#, à réécrire en `.csx` |
