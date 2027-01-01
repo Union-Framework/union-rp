@@ -1,0 +1,75 @@
+# Cahiers des charges : règles communes et ordre
+
+**Date :** 1er janvier 2027. **État :** proposition, à valider par l'utilisateur.
+
+Huit projets n'ont encore aucun code. Chacun a son cahier dans son dossier. Ce document contient ce qui vaut pour tous.
+
+| Ordre | Projet | En une phrase | Cahier |
+|---|---|---|---|
+| 1 | Papiers | Carte d'identité, permis de conduire, permis d'arme unique | [cahier](../union-sbox-papiers/CAHIER_DES_CHARGES.md) |
+| 2 | Médical | Blessures, soins, appel au 15, fiche patient | [cahier](../union_sbox_medical/CAHIER_DES_CHARGES.md) |
+| 3 | Métiers | Missions, grades et service pour les métiers légaux | [cahier](../union_sbox_job/CAHIER_DES_CHARGES.md) |
+| 4 | Véhicules | Acheter sa voiture, la garer, la retrouver | [cahier](../union-sbox-vehicles/CAHIER_DES_CHARGES.md) |
+| 5 | Logement | Acheter ou louer un logement qui reste à soi | [cahier](../union-sbox-housing/CAHIER_DES_CHARGES.md) |
+| 6 | Téléphone | Le téléphone Union et ses applications | [cahier](../union-sbox-phone/CAHIER_DES_CHARGES.md) |
+| 7 | Fabrication | Établis et recettes avec les objets de l'inventaire | [cahier](../union-sbox-crafting/CAHIER_DES_CHARGES.md) |
+| 8 | Métiers illégaux | Cambriolage, vol de voiture, receleur | [cahier](../union_sbox_job_illegal/CAHIER_DES_CHARGES.md) |
+
+## Pourquoi cet ordre
+
+- **Papiers** est petit et règle un vrai problème : deux permis d'arme s'ignorent aujourd'hui.
+- **Médical** et **Métiers** donnent une raison de jouer aux citoyens qui ne sont ni policiers ni voleurs.
+- **Véhicules** et **Logement** partagent la même idée : un bien acheté qui survit au redémarrage.
+- **Téléphone** vient après, car ses applications affichent ce que les autres modules savent faire.
+- **Métiers illégaux** est dernier : il vole dans les logements, les voitures et les commerces. Il faut d'abord qu'ils existent.
+
+## Avant de commencer
+
+1. **L'essai à deux joueurs** de l'inventaire, de la banque et de la police. Les huit projets reposent sur eux.
+2. **Une porte d'entrée dans l'inventaire.** Son catalogue d'objets est écrit en dur dans `uix_model.csx`. Un autre module ne peut pas y ajouter
+   d'objet. Papiers, Médical, Fabrication et Métiers illégaux en ont besoin. À faire une seule fois, dans l'inventaire.
+
+## Règles techniques communes
+
+- Scripts `.csx` seulement : DXRP ne charge pas le C# d'un addon publié. Limites de Breen : voir `union-sbox-inventory/csx/REPRISE.md`.
+- N'inventer aucune API DXRP : la vérifier dans `package.dxura.rp.dll`. Les classes citées dans les cahiers y ont été **lues**, pas essayées.
+- Un préfixe de classe par module, car les scripts n'acceptent pas les namespaces.
+- Chaque module marche seul. Le lien avec un autre module tient dans **un seul fichier** `xx_link.csx`, comme `ub_link.csx` de la banque.
+- Le serveur décide de tout. Le joueur envoie une demande ; le serveur retrouve qui il est par le réseau et revérifie distance, métier, argent et état.
+- Les données privées ne partent que vers le joueur concerné (`Rpc.FilterInclude`).
+
+## Argent
+
+- Passer par la banque : compte, billets `cash`, argent sale `dirty_money`.
+- Vérifier la place et le solde avant, débiter, livrer, rembourser si la livraison échoue.
+- Un gain légal est payé propre. Un gain illégal est payé en argent sale, à blanchir.
+
+## Sauvegarde
+
+- Dossier `union-<module>/` dans `FileSystem.Data`, côté serveur, avec la méthode déjà utilisée : deux copies, somme de contrôle, relecture.
+- Fichier illisible : on bloque et on prévient. On ne le remplace jamais par du vide.
+- Tout est lié au compte Steam, comme le casier de la police, car aucun système de personnages n'est actif.
+
+## Touches et commandes déjà prises
+
+- **Touches :** I, K, 1-9, molette et F7 (inventaire), F8 (police), F6 (s&box).
+- **Commandes :** `/17`, `/police`, `/bankadmin`, `/weapon`, et `/911`, `/112`, `/999` (DXRP).
+
+## Un module est terminé quand
+
+1. ses tests hors jeu passent avec le vrai moteur Breen et la vraie bibliothèque DXRP ;
+2. il a été essayé en jeu, seul, puis **à deux joueurs sur un serveur** ;
+3. ses données sont encore là après un redémarrage ;
+4. une demande forgée par un joueur sans droit est refusée ;
+5. sa notice dit ce qui est testé et ce qui ne l'est pas.
+
+## À trancher
+
+Chaque cahier finit par ses questions. Celles-ci changent le plus de choses :
+
+1. **Papiers :** remplacer l'addon Citizen ID, ou le garder à côté ?
+2. **Téléphone :** ton propre écran, avec les appels de DXRP derrière ?
+3. **Métiers illégaux :** garder Cocaine Factory ?
+4. **Logement :** achat définitif, location, ou les deux ?
+
+Les prix et durées des cahiers sont **proposés sans l'utilisateur**. Ils seront réglables sans toucher au code.

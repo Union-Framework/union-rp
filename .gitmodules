@@ -19,3 +19,15 @@
 [submodule "union-sbox-ui"]
 	path = resources/union-sbox-ui
 	url = https://github.com/kitotake/union-sbox-ui.git
+[submodule "union-sbox-police"]
+	path = resources/union-sbox-police
+	url = https://github.com/kitotake/union-sbox-police.git
+[submodule "union_sbox_weapons"]
+	path = resources/union_sbox_weapons
+	url = https://github.com/kitotake/union-sbox-weapons.git
+[submodule "union-sbox-RTM"]
+	path = resources/union-sbox-RTM
+	url = https://github.com/kitotake/union-sbox-rtm.git
+[submodule "union_sbox_status"]
+	path = resources/union_sbox_status
+	url = https://github.com/kitotake/union-sbox-status.git
