@@ -1,8 +1,8 @@
 # Ménage à valider
 
-**Date :** 1er janvier 2027. **Groupes A et D autorisés par l'utilisateur.** Les groupes B et C attendent ta réponse.
+**Date :** 1er janvier 2027. **Groupes A, B et D autorisés par l'utilisateur.** Le groupe C attend ta réponse.
 
-Tout A et D est fait, **sauf D7** : renommer les dossiers demande de fermer s&box, VS Code et les autres sessions ouvertes sur Union-RP.
+Tout A, B et D est fait, **sauf D7** : renommer les dossiers demande de fermer s&box, VS Code et les autres sessions ouvertes sur Union-RP.
 
 **Comment répondre :** coche `[x]` ce que tu autorises, ou dis-moi simplement « A tout, B sauf B3, pas C ».
 
@@ -28,12 +28,12 @@ Conseil : **oui**, mais regarde avant. Ce sont de vrais fichiers, remplacés dep
 
 | OK ? | N° | Quoi | Pourquoi | Ce que tu perds |
 |---|---|---|---|---|
-| [ ] | B1 | Anciens modules Lua `union-sbox-framework`, `-gamemode`, `-characters`, `-jobs` | Déjà absents du disque, mais encore inscrits dans le dépôt principal. On retire seulement l'inscription | Rien : leurs dépôts GitHub restent |
-| [ ] | B2 | `README.md` et `.gitignore` de `resources/` | Déjà absents du disque. Le README décrit le projet en Lua | Rien d'utile |
-| [ ] | B3 | `doc/AUDIT_STARTUP_LOCAL.md`, `doc/RAPPORT_AVANCEMENT.md`, `doc/REPOSITORIES.md` | Décrivent la version Lua abandonnée, et trompent celui qui les lit | L'historique du début du projet |
-| [ ] | B4 | Banque : `Code.desactive/`, `Assets/prefabs/union_bank/`, `Assets/items/`, `Assets/scenes/union_bank.scene`, `tests/Bank.Tests/` | Ancienne version C#. La notice dit qu'elle ne sert plus | La version C# de la banque |
-| [ ] | B5 | Inventaire : `ui/` et `tests/inventory_test.lua` | Démo React et test de l'ancien code Lua, qui n'existe plus | La démo web |
-| [ ] | B6 | Inventaire : `CHANGELOG-FIXES.md`, `FINAL-AUDIT.md`, `Audit de l’inventaire Union.md`, `Union Inventory rapport du patch DXRP.md` | Quatre rapports de fin décembre sur la version C# | Je peux les **ranger dans `docs/archives/`** au lieu de les supprimer |
+| [x] fait | B1 | Anciens modules Lua `union-sbox-framework`, `-gamemode`, `-characters`, `-jobs` | Déjà absents du disque, mais encore inscrits dans le dépôt principal. On retire seulement l'inscription | Rien : leurs dépôts GitHub restent |
+| [x] fait | B2 | `README.md` et `.gitignore` de `resources/` | Déjà absents du disque. Le README décrit le projet en Lua | Rien d'utile |
+| [x] fait | B3 | `doc/AUDIT_STARTUP_LOCAL.md`, `doc/RAPPORT_AVANCEMENT.md`, `doc/REPOSITORIES.md` | Décrivent la version Lua abandonnée, et trompent celui qui les lit | L'historique du début du projet |
+| [x] fait | B4 | Banque : `Code.desactive/`, `Assets/prefabs/union_bank/`, `Assets/items/`, `Assets/scenes/union_bank.scene`, `tests/Bank.Tests/` | Ancienne version C#. La notice dit qu'elle ne sert plus | La version C# de la banque |
+| [x] fait | B5 | Inventaire : `ui/` et `tests/inventory_test.lua` | Démo React et test de l'ancien code Lua, qui n'existe plus | La démo web |
+| [x] fait | B6 | Inventaire : `CHANGELOG-FIXES.md`, `FINAL-AUDIT.md`, `Audit de l’inventaire Union.md`, `Union Inventory rapport du patch DXRP.md` | Quatre rapports de fin décembre sur la version C# | Rien : rangés dans `docs/archives/` |
 
 ## C. À toi de décider
 
@@ -46,6 +46,7 @@ Je ne sais pas si tu t'en sers.
 | [ ] | C3 | `setup-blender-mcp.cmd`, à la racine | A servi à installer le lien avec Blender. Inutile si l'installation marche. **Hors git** |
 | [ ] | C4 | `union-sbox-inventory/Dxrp.desactive/` | Un seul fichier C#, débranché. Il touche à la version C# de référence, que tu m'as dit de ne pas modifier |
 | [ ] | C5 | `.sbox/` de l'inventaire, de la banque, de la roue et des armes | 178 Mo de cache. L'éditeur le refait, mais retélécharge tout. Éditeur fermé obligatoire. **Hors git** |
+| [ ] | C6 | `union-sbox-bank/INSTALLER.bat` et `installer.ps1` | Trouvé pendant le ménage. Ne marche plus : il installait l'ancienne banque C# depuis un dossier `union_sbox_bank/` qui n'existe plus. Conseil : supprimer |
 
 ## D. Modifier
 
