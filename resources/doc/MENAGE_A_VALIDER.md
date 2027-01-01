@@ -2,7 +2,7 @@
 
 **Date :** 1er janvier 2027. **Groupes A et D autorisés par l'utilisateur.** Les groupes B et C attendent ta réponse.
 
-**En attente** = autorisé, mais l'inventaire et les armes ont des changements non commités d'une autre session. D7 demande aussi de fermer les éditeurs.
+Tout A et D est fait, **sauf D7** : renommer les dossiers demande de fermer s&box, VS Code et les autres sessions ouvertes sur Union-RP.
 
 **Comment répondre :** coche `[x]` ce que tu autorises, ou dis-moi simplement « A tout, B sauf B3, pas C ».
 
@@ -15,12 +15,12 @@ Conseil : **oui à tout.**
 
 | OK ? | N° | Quoi | Taille | Pourquoi |
 |---|---|---|---|---|
-| [x] en attente | A1 | `union-sbox-inventory/git-vide-a-supprimer/` | 61 Ko | Dépôt git vide : aucun commit, aucun objet |
-| [x] en attente | A2 | `union-sbox-inventory/Audit de l#U2019inventaire Union.md` | 12 Ko | Copie identique de `Audit de l’inventaire Union.md`, avec un nom abîmé |
-| [x] en attente | A3 | `union_sbox_weapons/LISEZMOI02.md` | 1 Ko | Ancienne notice. Elle dit que le pistolet n'est pas jouable, ce qui est faux aujourd'hui |
+| [x] fait | A1 | `union-sbox-inventory/git-vide-a-supprimer/` | 61 Ko | Dépôt git vide : aucun commit, aucun objet |
+| [x] fait | A2 | `union-sbox-inventory/Audit de l#U2019inventaire Union.md` | 12 Ko | Copie identique de `Audit de l’inventaire Union.md`, avec un nom abîmé |
+| [x] fait | A3 | `union_sbox_weapons/LISEZMOI02.md` | 1 Ko | Ancienne notice. Elle dit que le pistolet n'est pas jouable, ce qui est faux aujourd'hui |
 | [x] fait | A4 | `note.txt`, à la racine de `union-rp` | 4 Mo | Liste automatique des fichiers du disque. **Hors git** |
-| [x] en partie | A5 | `bin/` et `obj/` des bancs de test de la police, de la banque et de l'inventaire | 239 Mo | Refaits à chaque lancement des tests. **Hors git**. **Fait pour la police et la banque**, reste l'inventaire |
-| [x] en partie | A6 | `.vs/` de l'inventaire et de la banque | 30 Mo | Cache de Visual Studio, refait tout seul. **Hors git**. **Fait pour la banque**, reste l'inventaire |
+| [x] fait | A5 | `bin/` et `obj/` des bancs de test de la police, de la banque et de l'inventaire | 239 Mo | Refaits à chaque lancement des tests. **Hors git** |
+| [x] fait | A6 | `.vs/` de l'inventaire et de la banque | 30 Mo | Cache de Visual Studio, refait tout seul. **Hors git** |
 
 ## B. Anciennes versions
 
@@ -55,10 +55,10 @@ Conseil : **oui à tout.**
 |---|---|---|---|
 | [x] fait | D1 | `start-unionrp.bat` | Ne marche plus : il lance `resources/Start-UnionRP.ps1`, qui n'existe pas. Le réparer, ou le supprimer si `start.bat` te suffit. **Hors git** |
 | [x] fait | D2 | `union-sbox-bank/README.md` | Dit que rien n'est codé. Le remplacer par un résumé qui renvoie à `LISEZMOI.md` |
-| [x] en attente | D3 | `union-sbox-inventory/README.md` | Parle d'un dossier `lua/` absent et de la version C#. Mettre la version `.csx` en premier |
+| [x] fait | D3 | `union-sbox-inventory/README.md` | Parle d'un dossier `lua/` absent et de la version C#. Mettre la version `.csx` en premier |
 | [x] fait | D4 | Roue d'outils : pas de notice | En écrire une courte |
 | [x] fait | D5 | `resources/README.md` | En écrire un nouveau : liste des modules, état, lien vers les cahiers |
-| [x] en partie | D6 | Branches GitHub de l'inventaire et de la banque | Le vrai code est sur `prototype/csx` et `feat/noma-tpe-models`, pas sur `main`. Sur GitHub, on voit donc l'ancien inventaire. Fusionner dans `main`. **Fait pour la banque**, reste l'inventaire |
+| [x] fait | D6 | Branches GitHub de l'inventaire et de la banque | Le vrai code est sur `prototype/csx` et `feat/noma-tpe-models`, pas sur `main`. Sur GitHub, on voit donc l'ancien inventaire. Fusionner dans `main` |
 | [x] en attente | D7 | Noms des dossiers | Certains ont des tirets (`union-sbox-police`), d'autres des traits bas (`union_sbox_weapons`). Choisir les tirets. À faire **en dernier**, éditeurs fermés, car des chemins changent |
 
 ## À garder, surtout
@@ -75,4 +75,3 @@ Conseil : **oui à tout.**
 3. B4 à B6 et C, selon tes réponses.
 4. D7 à la fin.
 
-L'inventaire et les armes sont en cours de modification dans une autre session. Je n'y toucherai qu'une fois ce travail commité.

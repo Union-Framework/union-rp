@@ -16,17 +16,17 @@ Un joueur équipe son arme (chargeur long, silencieux, viseur). Il achète les a
 - **Marché noir** : vendeur placé depuis F7, comme un vendeur normal. Il ne vend que les articles du marché noir, et le vendeur normal ne les
   vend pas. Il accepte le liquide (billets, puis portefeuille DXRP) ou l'argent sale (objet `dirty_money`), jamais la banque. Prix réglables dans F7.
 - **Accessoire** : objet illégal de l'inventaire. Le monter le retire de l'inventaire, le retirer de l'arme le rend.
-- **Panneau** : arme en main, une touche montre les emplacements canon, chargeur et viseur.
-- **Serveur** : il vérifie tout. Rien ne change pendant un tir ou un rechargement, ni si le joueur est mort ou menotté.
+- **Panneau** : arme en main, la touche O (libre dans DXRP) montre les emplacements qui ont un accessoire pour cette arme.
+- **Serveur** : il vérifie tout. Rien ne change pendant un rechargement, ni si le joueur est mort, menotté ou assommé.
 - **Sauvegarde** : dans la fiche du numéro de série. L'accessoire suit donc l'arme dans l'inventaire, au sol et chez un autre joueur.
 - **Autres joueurs** : ils voient l'accessoire et entendent la différence.
 
 ## Accessoires de l'UP-9
-| Lot | Accessoire | Effet |
-|---|---|---|
-| 1 | Chargeur long | 20 coups au lieu de 13. Les balles viennent de la réserve et y retournent |
-| 2 | Silencieux | Tir plus discret, flamme réduite, mêmes dégâts |
-| 3 | Point rouge | Visée plus claire, arme toujours à l'écran |
+| Lot | Accessoire | Effet | État |
+|---|---|---|---|
+| 1 | Chargeur long | 20 coups au lieu de 13. Les balles viennent de la réserve et y retournent | Fait |
+| 2 | Silencieux | Tir plus discret, flamme réduite, mêmes dégâts | À faire |
+| 3 | Point rouge | Visée plus claire, arme toujours à l'écran | À faire |
 
 Un accessoire n'apparaît au marché noir que lorsqu'il fonctionne vraiment.
 
