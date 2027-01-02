@@ -17,15 +17,16 @@ Serveur roleplay français sur s&box, construit par-dessus DXRP (`dxura.rp`). Ch
 | [`union-sbox-housing`](union-sbox-housing) | Acheter ou louer un logement, colocataires | Testé seul en jeu, sauf les vrais clics |
 | [`union-sbox-crafting`](union-sbox-crafting) | Établis et recettes avec les objets de l'inventaire | Testé seul en jeu |
 | [`union-sbox-phone`](union-sbox-phone) | Téléphone : appels, messages, urgences, annonces, banque | Écrit, testé hors du jeu seulement |
+| [`union_sbox_job_illegal`](union_sbox_job_illegal) | Braquage de commerce, cambriolage, receleur | Écrit, testé hors du jeu seulement |
 | [`union-sbox-RTM`](union-sbox-RTM) | Roue d'outils | Écrit, aucun essai noté |
 | [`union-sbox-ui`](union-sbox-ui) | Notifications, compteur de vitesse | En C#, à réécrire en `.csx` |
 | [`union_sbox_status`](union_sbox_status) | Faim, soif, endurance | En C#, à réécrire en `.csx` |
 
 **Aucun module n'a encore été essayé à deux joueurs sur un vrai serveur.**
 
-## Projets à commencer
+## Suite
 
-Métiers illégaux : voir les [cahiers des charges](doc/CAHIERS_DES_CHARGES.md).
+Les huit projets ont leur première version. Les lots suivants sont dans les [cahiers des charges](doc/CAHIERS_DES_CHARGES.md).
 
 ## Mémoire du code
 

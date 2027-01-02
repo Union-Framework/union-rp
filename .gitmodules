@@ -40,3 +40,6 @@
 [submodule "resources/union-sbox-phone"]
 	path = resources/union-sbox-phone
 	url = https://github.com/kitotake/union-sbox-phone.git
+[submodule "resources/union_sbox_job_illegal"]
+	path = resources/union_sbox_job_illegal
+	url = https://github.com/kitotake/union-sbox-job-illegal.git
