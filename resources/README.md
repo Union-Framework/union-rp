@@ -13,9 +13,10 @@ Serveur roleplay français sur s&box, construit par-dessus DXRP (`dxura.rp`). Ch
 | [`union-sbox-papiers`](union-sbox-papiers) | Carte d'identité, permis d'arme unique | Testé seul en jeu |
 | [`union_sbox_medical`](union_sbox_medical) | Blessures et soins | Testé seul en jeu |
 | [`union_sbox_job`](union_sbox_job) | Missions, grades, taxi | Testé seul en jeu, sauf le taxi |
-| [`union-sbox-vehicles`](union-sbox-vehicles) | Concession, garages, plaques, doubles des clés | Écrit, testé hors du jeu seulement |
-| [`union-sbox-housing`](union-sbox-housing) | Acheter ou louer un logement, colocataires | Écrit, testé hors du jeu seulement |
-| [`union-sbox-crafting`](union-sbox-crafting) | Établis et recettes avec les objets de l'inventaire | Écrit, testé hors du jeu seulement |
+| [`union-sbox-vehicles`](union-sbox-vehicles) | Concession, garages, plaques, doubles des clés | Testé seul en jeu |
+| [`union-sbox-housing`](union-sbox-housing) | Acheter ou louer un logement, colocataires | Testé seul en jeu, sauf les vrais clics |
+| [`union-sbox-crafting`](union-sbox-crafting) | Établis et recettes avec les objets de l'inventaire | Testé seul en jeu |
+| [`union-sbox-phone`](union-sbox-phone) | Téléphone : appels, messages, urgences, annonces, banque | Écrit, testé hors du jeu seulement |
 | [`union-sbox-RTM`](union-sbox-RTM) | Roue d'outils | Écrit, aucun essai noté |
 | [`union-sbox-ui`](union-sbox-ui) | Notifications, compteur de vitesse | En C#, à réécrire en `.csx` |
 | [`union_sbox_status`](union_sbox_status) | Faim, soif, endurance | En C#, à réécrire en `.csx` |
@@ -24,7 +25,7 @@ Serveur roleplay français sur s&box, construit par-dessus DXRP (`dxura.rp`). Ch
 
 ## Projets à commencer
 
-Téléphone et métiers illégaux : voir les [cahiers des charges](doc/CAHIERS_DES_CHARGES.md).
+Métiers illégaux : voir les [cahiers des charges](doc/CAHIERS_DES_CHARGES.md).
 
 ## Mémoire du code
 

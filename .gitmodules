@@ -37,3 +37,6 @@
 [submodule "union-sbox-crafting"]
 	path = resources/union-sbox-crafting
 	url = https://github.com/kitotake/union-sbox-crafting.git
+[submodule "resources/union-sbox-phone"]
+	path = resources/union-sbox-phone
+	url = https://github.com/kitotake/union-sbox-phone.git
