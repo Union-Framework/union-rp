@@ -25,7 +25,7 @@ Un joueur équipe son arme (chargeur long, silencieux, viseur). Il achète les a
 | Lot | Accessoire | Effet | État |
 |---|---|---|---|
 | 1 | Chargeur long | 20 coups au lieu de 13. Les balles viennent de la réserve et y retournent | Fait |
-| 2 | Silencieux | Tir plus discret, flamme réduite, mêmes dégâts | À faire |
+| 2 | Silencieux | Tir plus discret, flamme réduite, mêmes dégâts | Fait, son à écouter |
 | 3 | Point rouge | Visée plus claire, arme toujours à l'écran | À faire |
 
 Un accessoire n'apparaît au marché noir que lorsqu'il fonctionne vraiment.
@@ -36,4 +36,4 @@ Un accessoire n'apparaît au marché noir que lorsqu'il fonctionne vraiment.
 - Sans Union Weapons, l'inventaire marche comme avant.
 
 ## Choisi sans l'utilisateur, à ajuster
-Prix de départ (chargeur long : 2500 $), 20 coups, touche du panneau, tenue du vendeur.
+Prix de départ (chargeur long : 2500 $, silencieux : 4000 $), 20 coups, tir silencieux entendu jusqu'à 700 unités au lieu de 2500, touche du panneau, tenue du vendeur.

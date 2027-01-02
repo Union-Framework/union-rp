@@ -2,7 +2,7 @@
 
 **Date :** 1er janvier 2027. **État :** Papiers, Médical et Métiers sont écrits, testés hors du jeu et essayés seul dans l'éditeur, avec les réponses conseillées. Les autres restent des propositions, à valider par l'utilisateur.
 
-Huit projets ont chacun leur cahier dans leur dossier. Cinq n'ont encore aucun code. Ce document contient ce qui vaut pour tous.
+Neuf projets ont chacun leur cahier dans leur dossier. Cinq n'ont encore aucun code. Ce document contient ce qui vaut pour tous.
 
 | Ordre | Projet | En une phrase | Cahier | État |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Huit projets ont chacun leur cahier dans leur dossier. Cinq n'ont encore aucun c
 | 6 | Téléphone | Le téléphone Union et ses applications | [cahier](../union-sbox-phone/CAHIER_DES_CHARGES.md) | À écrire |
 | 7 | Fabrication | Établis et recettes avec les objets de l'inventaire | [cahier](../union-sbox-crafting/CAHIER_DES_CHARGES.md) | À écrire |
 | 8 | Métiers illégaux | Cambriolage, vol de voiture, receleur | [cahier](../union_sbox_job_illegal/CAHIER_DES_CHARGES.md) | À écrire |
+| en cours | Armurerie | Des armes numérotées, avec accessoires, skins et atelier | [cahier](../union_sbox_weapons/CAHIER_DES_CHARGES.md) | Lot 1 commencé |
 
 ## Pourquoi cet ordre
 
@@ -52,7 +53,7 @@ Huit projets ont chacun leur cahier dans leur dossier. Cinq n'ont encore aucun c
 
 ## Touches et commandes déjà prises
 
-- **Touches :** I, K, 1-9, molette et F7 (inventaire), F8 (police), F10 (médical), F11 (papiers), X (roue d'outils), F6 (s&box). F9 est gardée pour le téléphone.
+- **Touches :** I, K, 1-9, molette et F7 (inventaire), F8 (police), F10 (médical), F11 (papiers), O (armes), X (roue d'outils), F6 (s&box). F9 est gardée pour le téléphone.
 - **Commandes :** `/17`, `/police`, `/papiers`, `/guichet`, `/soins`, `/hopital`, `/service`, `/mission`, `/taxi`, `/course`, `/metier`, `/bankadmin`, `/weapon`, et `/911`, `/112`, `/999` (DXRP).
 
 ## Un module est terminé quand
