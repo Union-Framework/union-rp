@@ -115,7 +115,7 @@ union_sbox_weapons/
   sources_3d/                         fichiers Blender
   tools/                          [~] contrôle de chaque arme, pièce et finition
   tests/                          [~] règles, et banc qui exécute les scripts
-  NOUVELLE_ARME.md                [+] la méthode, étape par étape
+  Documentation/                  [+] guides, catalogue, méthode pour ajouter une arme
 ```
 
 ### L'atelier
@@ -197,7 +197,7 @@ Chaque lot se joue, se teste et peut s'arrêter là.
 | 3 | Atelier avec arme en 3D, avant et après, configurations | tout se fait à la souris, sans le panneau O |
 | 4 | Finitions et camouflages | un autre joueur voit le bon camouflage ; aucune caractéristique ne bouge |
 | 5 | Composants de l'UP-9 | remplacer, rendre, et relancer sans perte ni double |
-| 6 | 1911, Magnum, M9, pied-de-biche, avec `NOUVELLE_ARME.md` | la quatrième s'ajoute sans toucher aux règles |
+| 6 | 1911, Magnum, M9, pied-de-biche, avec `Documentation/ajouter-une-arme.md` | la quatrième s'ajoute sans toucher aux règles |
 | 7 | Vente, permis, armurier, lien avec la Fabrication | un joueur sans permis ne peut pas acheter |
 
 **Entre chaque lot : un essai à deux joueurs.** Ta feuille de route le place avant tout nouveau module, et il n'a pas encore eu lieu.
