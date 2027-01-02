@@ -28,3 +28,9 @@
 [submodule "union_sbox_job"]
 	path = resources/union_sbox_job
 	url = https://github.com/kitotake/union-sbox-job.git
+[submodule "union-sbox-vehicles"]
+	path = resources/union-sbox-vehicles
+	url = https://github.com/kitotake/union-sbox-vehicles.git
+[submodule "union-sbox-housing"]
+	path = resources/union-sbox-housing
+	url = https://github.com/kitotake/union-sbox-housing.git

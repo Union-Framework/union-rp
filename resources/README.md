@@ -4,7 +4,7 @@ Serveur roleplay français sur s&box, construit par-dessus DXRP (`dxura.rp`). Ch
 
 ## Modules
 
-| Dossier | Rôle | État au 1er janvier 2027 |
+| Dossier | Rôle | État au 2 janvier 2027 |
 |---|---|---|
 | [`union-sbox-inventory`](union-sbox-inventory) | Objets, sacs, coffres, vendeurs | Testé seul en jeu. Version `.csx` dans `csx/` |
 | [`union-sbox-bank`](union-sbox-bank) | Cartes, paiements, blanchiment, braquages | Testé seul en jeu |
@@ -13,6 +13,8 @@ Serveur roleplay français sur s&box, construit par-dessus DXRP (`dxura.rp`). Ch
 | [`union-sbox-papiers`](union-sbox-papiers) | Carte d'identité, permis d'arme unique | Testé seul en jeu |
 | [`union_sbox_medical`](union_sbox_medical) | Blessures et soins | Testé seul en jeu |
 | [`union_sbox_job`](union_sbox_job) | Missions, grades, taxi | Testé seul en jeu, sauf le taxi |
+| [`union-sbox-vehicles`](union-sbox-vehicles) | Concession, garages, plaques, doubles des clés | Écrit, testé hors du jeu seulement |
+| [`union-sbox-housing`](union-sbox-housing) | Acheter ou louer un logement, colocataires | Écrit, testé hors du jeu seulement |
 | [`union-sbox-RTM`](union-sbox-RTM) | Roue d'outils | Écrit, aucun essai noté |
 | [`union-sbox-ui`](union-sbox-ui) | Notifications, compteur de vitesse | En C#, à réécrire en `.csx` |
 | [`union_sbox_status`](union_sbox_status) | Faim, soif, endurance | En C#, à réécrire en `.csx` |
@@ -21,7 +23,7 @@ Serveur roleplay français sur s&box, construit par-dessus DXRP (`dxura.rp`). Ch
 
 ## Projets à commencer
 
-Véhicules, logement, téléphone, fabrication et métiers illégaux : voir les [cahiers des charges](doc/CAHIERS_DES_CHARGES.md).
+Téléphone, fabrication et métiers illégaux : voir les [cahiers des charges](doc/CAHIERS_DES_CHARGES.md).
 
 ## Mémoire du code
 
@@ -36,6 +38,8 @@ node doc/memoire.mjs ecrire   # met les notes à jour
 
 - DXRP ne charge que les scripts `.csx` d'un addon publié, pas le C#.
 - Les limites du moteur de scripts sont dans `union-sbox-inventory/csx/REPRISE.md`.
+- Documentation officielle de DXRP : https://dxrp.net/docs. Trop de pages ouvertes d'un coup : le site bloque quelques minutes.
+- `Door` et `Vehicle` de DXRP redéfinissent `IsValid()` : appelé sur une valeur null, il arrête le script. Écrire `x != null && x.IsValid()`.
 
 ## Récupérer le projet
 

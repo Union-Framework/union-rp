@@ -1,16 +1,16 @@
 # Cahiers des charges : règles communes et ordre
 
-**Date :** 1er janvier 2027. **État :** Papiers, Médical et Métiers sont écrits, testés hors du jeu et essayés seul dans l'éditeur, avec les réponses conseillées. Les autres restent des propositions, à valider par l'utilisateur.
+**Date :** 2 janvier 2027. **État :** Papiers, Médical et Métiers sont écrits, testés hors du jeu et essayés seul dans l'éditeur, avec les réponses conseillées. Véhicules et Logement sont écrits de la même façon, mais testés hors du jeu seulement. Les autres restent des propositions, à valider par l'utilisateur.
 
-Huit projets ont chacun leur cahier dans leur dossier. Cinq n'ont encore aucun code. Ce document contient ce qui vaut pour tous.
+Huit projets ont chacun leur cahier dans leur dossier. Trois n'ont encore aucun code. Ce document contient ce qui vaut pour tous.
 
 | Ordre | Projet | En une phrase | Cahier | État |
 |---|---|---|---|---|
 | 1 | Papiers | Carte d'identité, permis de conduire, permis d'arme unique | [cahier](../union-sbox-papiers/CAHIER_DES_CHARGES.md) | Lot 1 écrit |
 | 2 | Médical | Blessures, soins, appel au 15, fiche patient | [cahier](../union_sbox_medical/CAHIER_DES_CHARGES.md) | Lot 1 écrit |
 | 3 | Métiers | Missions, grades et service pour les métiers légaux | [cahier](../union_sbox_job/CAHIER_DES_CHARGES.md) | Lots 1 et 2 écrits |
-| 4 | Véhicules | Acheter sa voiture, la garer, la retrouver | [cahier](../union-sbox-vehicles/CAHIER_DES_CHARGES.md) | À écrire |
-| 5 | Logement | Acheter ou louer un logement qui reste à soi | [cahier](../union-sbox-housing/CAHIER_DES_CHARGES.md) | À écrire |
+| 4 | Véhicules | Acheter sa voiture, la garer, la retrouver | [cahier](../union-sbox-vehicles/CAHIER_DES_CHARGES.md) | Lot 1 écrit |
+| 5 | Logement | Acheter ou louer un logement qui reste à soi | [cahier](../union-sbox-housing/CAHIER_DES_CHARGES.md) | Lot 1 écrit |
 | 6 | Téléphone | Le téléphone Union et ses applications | [cahier](../union-sbox-phone/CAHIER_DES_CHARGES.md) | À écrire |
 | 7 | Fabrication | Établis et recettes avec les objets de l'inventaire | [cahier](../union-sbox-crafting/CAHIER_DES_CHARGES.md) | À écrire |
 | 8 | Métiers illégaux | Cambriolage, vol de voiture, receleur | [cahier](../union_sbox_job_illegal/CAHIER_DES_CHARGES.md) | À écrire |
@@ -52,8 +52,10 @@ Huit projets ont chacun leur cahier dans leur dossier. Cinq n'ont encore aucun c
 
 ## Touches et commandes déjà prises
 
+- **Touches de DXRP à ne pas reprendre :** L, J, H, K, N, U, Y et les flèches en voiture ; B, C, E, F, G, M, P, Q, R, V, X, Z à pied. T est libre.
+- **Mains vides devant une porte de logement :** clic molette et clic droit (logement). **Alt + clic droit** sur sa voiture (véhicules).
 - **Touches :** I, K, 1-9, molette et F7 (inventaire), F8 (police), F10 (médical), F11 (papiers), X (roue d'outils), F6 (s&box). F9 est gardée pour le téléphone.
-- **Commandes :** `/17`, `/police`, `/papiers`, `/guichet`, `/soins`, `/hopital`, `/service`, `/mission`, `/taxi`, `/course`, `/metier`, `/bankadmin`, `/weapon`, et `/911`, `/112`, `/999` (DXRP).
+- **Commandes :** `/17`, `/police`, `/papiers`, `/guichet`, `/soins`, `/hopital`, `/service`, `/mission`, `/taxi`, `/course`, `/metier`, `/vehicules`, `/cle`, `/garage`, `/concession`, `/logement`, `/bankadmin`, `/weapon`, et `/911`, `/112`, `/999` (DXRP).
 
 ## Un module est terminé quand
 
