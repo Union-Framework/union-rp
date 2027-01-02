@@ -53,7 +53,7 @@ Neuf projets ont chacun leur cahier dans leur dossier. Cinq n'ont encore aucun c
 
 ## Touches et commandes déjà prises
 
-- **Touches :** I, K, 1-9, molette et F7 (inventaire), F8 (police), F10 (médical), F11 (papiers), O (armes), X (roue d'outils), F6 (s&box). F9 est gardée pour le téléphone.
+- **Touches :** I, K, 1-9, molette et F7 (inventaire), F8 (police), F10 (médical), F11 (papiers), O (armes), L (lampe et laser des armes), G (C4 posé, sinon lâcher), X (roue d'outils), F6 (s&box). F9 est gardée pour le téléphone.
 - **Commandes :** `/17`, `/police`, `/papiers`, `/guichet`, `/soins`, `/hopital`, `/service`, `/mission`, `/taxi`, `/course`, `/metier`, `/bankadmin`, `/weapon`, et `/911`, `/112`, `/999` (DXRP).
 
 ## Un module est terminé quand
