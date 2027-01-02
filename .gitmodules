@@ -34,3 +34,6 @@
 [submodule "union-sbox-housing"]
 	path = resources/union-sbox-housing
 	url = https://github.com/kitotake/union-sbox-housing.git
+[submodule "union-sbox-crafting"]
+	path = resources/union-sbox-crafting
+	url = https://github.com/kitotake/union-sbox-crafting.git

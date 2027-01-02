@@ -15,6 +15,7 @@ Serveur roleplay français sur s&box, construit par-dessus DXRP (`dxura.rp`). Ch
 | [`union_sbox_job`](union_sbox_job) | Missions, grades, taxi | Testé seul en jeu, sauf le taxi |
 | [`union-sbox-vehicles`](union-sbox-vehicles) | Concession, garages, plaques, doubles des clés | Écrit, testé hors du jeu seulement |
 | [`union-sbox-housing`](union-sbox-housing) | Acheter ou louer un logement, colocataires | Écrit, testé hors du jeu seulement |
+| [`union-sbox-crafting`](union-sbox-crafting) | Établis et recettes avec les objets de l'inventaire | Écrit, testé hors du jeu seulement |
 | [`union-sbox-RTM`](union-sbox-RTM) | Roue d'outils | Écrit, aucun essai noté |
 | [`union-sbox-ui`](union-sbox-ui) | Notifications, compteur de vitesse | En C#, à réécrire en `.csx` |
 | [`union_sbox_status`](union_sbox_status) | Faim, soif, endurance | En C#, à réécrire en `.csx` |
@@ -23,7 +24,7 @@ Serveur roleplay français sur s&box, construit par-dessus DXRP (`dxura.rp`). Ch
 
 ## Projets à commencer
 
-Téléphone, fabrication et métiers illégaux : voir les [cahiers des charges](doc/CAHIERS_DES_CHARGES.md).
+Téléphone et métiers illégaux : voir les [cahiers des charges](doc/CAHIERS_DES_CHARGES.md).
 
 ## Mémoire du code
 
