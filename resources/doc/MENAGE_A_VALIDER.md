@@ -42,7 +42,7 @@ Je ne sais pas si tu t'en sers.
 | OK ? | N° | Quoi | À savoir |
 |---|---|---|---|
 | [ ] | C1 | `union-sbox-inventory/Editor/ClaudeBridge/` | 39 533 lignes : un pont entre l'éditeur s&box et Claude, sans rapport avec l'inventaire. **Si tu l'utilises, garde-le.** Ne pas toucher à `Editor/UnionAddonCodeLoader.cs`, à côté, qui sert |
-| [ ] | C2 | `union_sbox_weapons/union_sbox_weapons.sbproj` et `.slnx` | Second projet pour le même module. La notice dit d'ouvrir `union-weapons.sbproj`. L'un des deux prête à confusion |
+| [x] fait | C2 | `union_sbox_weapons/union_sbox_weapons.sbproj` et `.slnx` | Second projet pour le même module. La notice dit d'ouvrir `union-weapons.sbproj`. L'un des deux prête à confusion |
 | [ ] | C3 | `setup-blender-mcp.cmd`, à la racine | A servi à installer le lien avec Blender. Inutile si l'installation marche. **Hors git** |
 | [ ] | C4 | `union-sbox-inventory/Dxrp.desactive/` | Un seul fichier C#, débranché. Il touche à la version C# de référence, que tu m'as dit de ne pas modifier |
 | [ ] | C5 | `.sbox/` de l'inventaire, de la banque, de la roue et des armes | 178 Mo de cache. L'éditeur le refait, mais retélécharge tout. Éditeur fermé obligatoire. **Hors git** |
